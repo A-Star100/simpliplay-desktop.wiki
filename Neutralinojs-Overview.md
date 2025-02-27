@@ -10,7 +10,7 @@ This can trigger antivirus software, unlike Electron, which packages your web-ba
 
 Electron on paper may seem a lot faster, but Neutralinojs's C++ static server is **extremely** optimized for performance, so not much of a difference is made, but once Electron's cache has ramped up, it starts up faster than Neutralinojs or at the same speed on most devices.
 
-Neutralinojs using a web server can be disadvantageous, however, because `file://` URIs and CORS will apply when accessing online resources, unlike Electron, which supports `file://` URIs because it is a trusted environment and thus CORS doesn't apply, so any online resource may load at your wish unless you specify otherwise in your Electron app's Node.js.
+Neutralinojs using a web server can be disadvantageous, however, because `file://` URIs won't work (Neutralinojs adds `http://` to the start of them, but it won't work even if you remove that) and CORS will apply when accessing online resources, unlike Electron, which supports `file://` URIs because it is a trusted environment and thus CORS doesn't apply, so any online resource may load at your wish unless you specify otherwise in your Electron app's Node.js.
 
 But Neutralinojs offers **one thing** that obliterates all of its disadvantages. The file size is less. Much less. Your average Electron app can be ~252 MB on some devices, but your average Neutralinojs app is ~2MB on those same machines!
 
