@@ -1,5 +1,5 @@
 # Neutralinojs Overview
-To learn more about[Neutralinojs](https://neutralino.js.org/), [just read their docs](https://neutralino.js.org/docs/).
+To learn more about [Neutralinojs](https://neutralino.js.org/), [just read their docs](https://neutralino.js.org/docs/).
 
 ## What is Neutralinojs
 Neutralinojs is a cross-platform framework like [Electron](https://electronjs.org) that embeds your web app inside a browser. But the difference is that Neutralinojs uses the built-in web browser that comes with your computer instead of packaging a fully-fledged web browser like Chromium, saving hundreds of MBs of space, but this also means a few disadvantages.
