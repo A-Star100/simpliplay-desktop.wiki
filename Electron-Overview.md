@@ -10,7 +10,7 @@ It uses FFmpeg, just like popular media players [VLC](https://www.videolan.org/v
 
 SimpliPlay uses Electron like most platforms do, cross web-and-native interaction and all. To learn more about *that*, go to [Electron's docs](https://www.electronjs.org/docs/latest/).
 
-## How is this useful for us developers?
+## How is this useful for developers?
 Good question! It means that you only need to know one *real* language, and two other web standards!
 
 These are:
@@ -18,7 +18,7 @@ These are:
 2. HTML
 3. CSS
 
-So that's *all* you need to know modify the desktop app. Not a lot, right? I mean, you don't have to delve into native just yet!
+So that's *all* you need to know modify an Electron app. Not a lot, right? I mean, you don't have to delve into native just yet!
 
 ## How do I use Electron?
 Take a look at [Electron's documentation](https://www.electronjs.org/docs/latest/).
