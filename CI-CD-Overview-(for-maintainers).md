@@ -8,5 +8,6 @@ Once a release has been drafted, you can also publish to the Snap Store.
 
 First, go into the Actions tab, then select Publish to Snap Store in the left sidebar, and then press run workflow. Don't change the branch from main. You can select a channel to upload your release to (stable, beta, edge, etc) If there are errors about "upload uniqueness" it means that build has already been published to the Snap Store.
 
-### Publish to Flathub
-Coming soon
+### Do full release workflow
+To perform an entire release (mostly automated; just requires a tiny bit of manual intervention for the drafted release), go into the Actions tab, select Release in the left sidebar, then press run workflow, and keep the branch as main.
+A full release cycle will be performed, with builds (CI) and tests (Playwright) occuring simultaneously, and then a release will be drafted and the Snap will be published to the `edge` channel. To publish to `stable` this should be done manually.
