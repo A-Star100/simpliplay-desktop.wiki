@@ -8,6 +8,10 @@ Once a release has been drafted, you can also publish to the Snap Store.
 
 First, go into the Actions tab, then select Publish to Snap Store in the left sidebar, and then press run workflow. Don't change the branch from main. You can select a channel to upload your release to (stable, beta, edge, etc) If there are errors about "upload uniqueness" it means that build has already been published to the Snap Store.
 
-### Do full release workflow
-To perform an entire release (mostly automated; just requires a tiny bit of manual intervention for the drafted release), go into the Actions tab, select Release in the left sidebar, then press run workflow, and keep the branch as main.
-A full release cycle will be performed, with builds (CI) and tests (Playwright) occuring simultaneously, and then a release will be drafted and the Snap will be published to the `edge` channel. To publish to `stable` this should be done manually.
+### Run tests
+To run tests in Playwright (just to check if playback and some other functionality works as expected), go into the Actions tab, select Playwright Tests in the left sidebar, and then press run workflow, and keep the branch as main.
+
+Once done a `test-screenshots` artifact will be uploaded. If it contains the correct number of screenshots the size will be *around* ~400kb or more. If the screenshots process failed and the app failed to even launch; then no screenshots will be uploaded (or the artifact size will be miniscule; e.g ~0kb).
+
+To make sure if everything works as intended just download the screenshots artifact and check if everything is proper (it should be ideally).
+:)
